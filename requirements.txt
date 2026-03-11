@@ -1,0 +1,10 @@
+# 神经-符号 0-Day 漏洞发现框架依赖
+z3-solver>=4.12.0
+openai>=1.0.0
+httpx>=0.25.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+PyYAML>=6.0
+
+# 可选：创新点一「LLM 引导的符号执行」需 angr（建议 Linux 环境）
+# pip install angr
