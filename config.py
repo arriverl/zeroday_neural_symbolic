@@ -18,7 +18,7 @@ OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "")  # 兼容接口时使用
 LLM_MODEL = os.getenv("ZERODAY_LLM_MODEL", "gpt-4o-mini")  # 长链推理建议 gpt-4o / deepseek-reasoner
 
 # DeepSeek 专用：若设置 DEEPSEEK_API_KEY，将自动使用 DeepSeek 接口与模型
-DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "sk-6aa80d285a3f4f4d8a70e7535f4a6f14")
+DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "")
 DEEPSEEK_BASE_URL = os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com")
 DEEPSEEK_MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-chat")  # 长链推理可用 deepseek-reasoner
 if DEEPSEEK_API_KEY:
